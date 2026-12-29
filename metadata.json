@@ -1,0 +1,6 @@
+{
+  "name": "PY Ticket Machine",
+  "description": "Landscape Android transit kiosk simulation with a 6-state machine, sample sen fare table, coin and note simulation, 60-second inactivity timeout, refund handling, and Room token persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
